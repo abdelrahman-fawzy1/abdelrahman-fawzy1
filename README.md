@@ -1,16 +1,22 @@
-## Hi there 👋
+# Abdelrahman Fawzy
 
-<!--
-**abdelrahman-fawzy1/abdelrahman-fawzy1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year Computer Science & AI student at Minia National University, Egypt.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying Computer Science & AI (second year)
+- Work with C++, C#, SQL and HTML/CSS/JS
+- Learning Python and data analysis
+- Currently building my first public projects
+
+## Now
+
+- ITIDA Gigs freelancing programme, Data Analysis track
+
+## Looking for
+
+- Remote internships and junior data work
+
+## Contact
+
+- abdelrahmanfawzy200100@gmail.com
