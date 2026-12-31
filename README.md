@@ -1,22 +1,27 @@
-# Abdelrahman Fawzy
+### Abdelrahman Fawzy
 
-Second-year Computer Science & AI student at Minia National University, Egypt.
+Second-year Computer Science & Artificial Intelligence student at Minia National University,
+Minya, Egypt. Expected graduation 2029.
 
-## About
+I build small, complete systems: a relational schema, the queries behind it, and the thing
+someone actually uses.
 
-- Studying Computer Science & AI (second year)
-- Work with C++, C#, SQL and HTML/CSS/JS
-- Learning Python and data analysis
-- Currently building my first public projects
+**Working with:** C++ · C# · SQL · HTML · CSS · JavaScript
 
-## Now
+**Projects**
+
+- [pharmacy-management-system](https://github.com/abdelrahman-fawzy1/pharmacy-management-system) — stock, suppliers and sales for a pharmacy
+- [restaurant-management-system](https://github.com/abdelrahman-fawzy1/restaurant-management-system) — menu, tables, orders and bills
+- [supermarket-management-system](https://github.com/abdelrahman-fawzy1/supermarket-management-system) — inventory and point of sale
+- [cashier-system](https://github.com/abdelrahman-fawzy1/cashier-system) — product lookup, running total, stored sale
+- [portfolio](https://github.com/abdelrahman-fawzy1/portfolio) — the source of my site
+
+**Now**
 
 - ITIDA Gigs freelancing programme, Data Analysis track
+- Learning Python and data analysis
+- Looking for remote internships and junior roles
 
-## Looking for
+**Elsewhere:** [portfolio](https://abdelrahman-fawzy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdelrhman-hussein-8a783641a) · [Kaggle](https://www.kaggle.com/abdofawzy5)
 
-- Remote internships and junior data work
-
-## Contact
-
-- abdelrahmanfawzy200100@gmail.com
+Reach me at abdelrahmanfawzy200100@gmail.com
